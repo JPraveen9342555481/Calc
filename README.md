@@ -25,7 +25,7 @@ Validate the HTML and CSS code.
 Publish the website in Localhost.
 
 ## PROGRAM :
-'''HTML
+```HTML
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -65,8 +65,8 @@ Publish the website in Localhost.
   <script src="script.js"></script>
 </body>
 </html>
-'''
-'''CSS
+```
+```CSS
 * {
   box-sizing: border-box;
   margin: 0;
@@ -124,8 +124,8 @@ button:hover { filter: brightness(1.25); }
 .operator { background: #ff9f0a; }
 .clear { background: #ff453a; }
 .equals { background: #30d158; }
-'''
-'''Javascript
+```
+```Javascript
 const display = document.getElementById('display');
 const operators = ['+', '-', '×', '÷'];
 let finished = false;
@@ -181,7 +181,7 @@ function calculate() {
 
   e.preventDefault();
 });
-'''
+```
 
 
 ## OUTPUT:
